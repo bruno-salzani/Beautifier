@@ -1,0 +1,30 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install dependencies
+        run: npm install
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps chromium
+      - name: Lint
+        run: npm run lint
+      - name: Unit and integration tests
+        run: npm run test:unit
+      - name: Format check
+        run: npm run format:check
+      - name: Smoke tests
+        run: npm run test:smoke
+      - name: Accessibility smoke tests
+        run: npx playwright test tests/smoke/accessibility.spec.ts
+      - name: End-to-end tests
+        run: npm run test:e2e

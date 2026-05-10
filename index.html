@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beautifier — CodeFormatter Pro | LimpaCódigo Online</title>
+    <meta
+      name="description"
+      content="Formate código online com privacidade total. Beautifier processa tudo localmente no seu navegador: rápido, seguro e sem backend."
+    />
+    <meta name="theme-color" content="#090c16" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' https://pagead2.googlesyndication.com; connect-src 'self'; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com;"
+    />
+    <link
+      rel="canonical"
+      href="https://beautifier.techcodecompany.com/index.html"
+    />
+
+    <meta property="og:title" content="Beautifier: CodeFormatter Pro" />
+    <meta
+      property="og:description"
+      content="LimpaCódigo Online com processamento local no navegador."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://beautifier.techcodecompany.com/index.html"
+    />
+    <meta
+      property="og:image"
+      content="https://beautifier.techcodecompany.com/assets/icons/favicon.svg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Beautifier: CodeFormatter Pro" />
+    <meta
+      name="twitter:description"
+      content="Formate código com privacidade e velocidade."
+    />
+
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a href="#formatter" class="skip-link">Pular para formatter</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#top" class="brand">Beautifier</a>
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="#features">Recursos</a>
+          <a href="#formatter">Formatter</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a href="#formatter" class="btn btn-primary">Formatar agora</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">CodeFormatter Pro</p>
+            <h1>LimpaCódigo Online com processamento 100% local</h1>
+            <p class="hero-subtitle">
+              Cole seu código, escolha a linguagem e formate em segundos. Sem
+              enviar dados para servidor, sem login e sem complicação.
+            </p>
+            <div class="hero-actions">
+              <a href="#formatter" class="btn btn-primary">Abrir formatter</a>
+              <a href="#features" class="btn btn-ghost">Ver recursos</a>
+            </div>
+            <p class="hero-note">
+              Privacidade por padrão: tudo roda no navegador.
+            </p>
+          </div>
+          <aside class="ad-slot ad-slot-banner" aria-label="Anúncio banner">
+            <ins
+              class="adsbygoogle"
+              style="display: block"
+              data-ad-client="ca-pub-6566192641888645"
+              data-ad-slot="5183612327"
+              data-ad-format="auto"
+              data-full-width-responsive="true"
+            ></ins>
+          </aside>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <div class="container">
+          <h2>Feito para produtividade, sem sacrificar segurança</h2>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>100% local</h3>
+              <p>Nenhum código é enviado para servidor.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Rápido</h3>
+              <p>Fluxo simples: colar, formatar, copiar.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Multi-linguagem</h3>
+              <p>JSON, JavaScript, HTML, CSS e texto.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Responsivo</h3>
+              <p>Desktop e mobile com foco em legibilidade.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="formatter" class="formatter-section">
+        <div class="container formatter-layout">
+          <div class="formatter-main">
+            <div class="section-head">
+              <h2>Formatter</h2>
+              <p>Escolha uma linguagem e normalize seu código em segundos.</p>
+            </div>
+
+            <div
+              class="toolbar"
+              role="group"
+              aria-label="Ferramentas de formatação"
+            >
+              <label for="languageSelect" class="sr-only">Linguagem</label>
+              <select id="languageSelect" class="input-select">
+                <option value="json">JSON</option>
+                <option value="javascript">JavaScript</option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="text">Texto genérico</option>
+              </select>
+              <button id="btnFormat" class="btn btn-primary" type="button">
+                Formatar
+              </button>
+              <button
+                id="btnCopy"
+                class="btn btn-secondary"
+                type="button"
+                disabled
+              >
+                Copiar
+              </button>
+              <button id="btnClear" class="btn btn-ghost" type="button">
+                Limpar
+              </button>
+            </div>
+
+            <div class="editor-grid">
+              <div class="editor-panel">
+                <div class="panel-head">
+                  <h3>Entrada</h3>
+                  <p id="inputStats">0 linhas · 0 caracteres</p>
+                </div>
+                <label for="inputCode" class="sr-only">Código de entrada</label>
+                <textarea
+                  id="inputCode"
+                  spellcheck="false"
+                  placeholder="Cole seu código aqui..."
+                  aria-describedby="privacyNote"
+                ></textarea>
+              </div>
+              <div class="editor-panel">
+                <div class="panel-head">
+                  <h3>Saída</h3>
+                  <p id="outputStats">0 linhas · 0 caracteres</p>
+                </div>
+                <label for="outputCode" class="sr-only">Código formatado</label>
+                <textarea
+                  id="outputCode"
+                  spellcheck="false"
+                  readonly
+                ></textarea>
+              </div>
+            </div>
+
+            <p id="privacyNote" class="privacy-note">
+              Processamento local no navegador. Nenhum dado é transmitido.
+            </p>
+            <p id="statusMessage" class="status-message" aria-live="polite"></p>
+          </div>
+
+          <aside class="formatter-aside" aria-label="Anúncios">
+            <div class="ad-slot ad-slot-square">
+              <ins
+                class="adsbygoogle"
+                style="display: block"
+                data-ad-client="ca-pub-6566192641888645"
+                data-ad-slot="9222479973"
+                data-ad-format="auto"
+                data-full-width-responsive="true"
+              ></ins>
+            </div>
+            <div class="ad-slot ad-slot-vertical">
+              <ins
+                class="adsbygoogle"
+                style="display: block"
+                data-ad-client="ca-pub-6566192641888645"
+                data-ad-slot="8543823128"
+                data-ad-format="auto"
+                data-full-width-responsive="true"
+              ></ins>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="faq" class="faq">
+        <div class="container">
+          <h2>Perguntas frequentes</h2>
+          <div class="faq-list">
+            <article>
+              <h3>Meu código vai para algum servidor?</h3>
+              <p>Não. O formatter roda inteiramente no navegador.</p>
+            </article>
+            <article>
+              <h3>Ele corrige código inválido?</h3>
+              <p>
+                Não. Ele formata e normaliza e avisa quando houver erro de
+                sintaxe.
+              </p>
+            </article>
+            <article>
+              <h3>Quais linguagens são suportadas?</h3>
+              <p>JSON, JavaScript, HTML, CSS e texto genérico.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© <span id="year"></span> Beautifier — CodeFormatter Pro</p>
+        <p>
+          <a href="privacy.html">Privacidade</a> ·
+          <a href="terms.html">Termos</a> ·
+          <a href="cookies.html">Cookies</a>
+        </p>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <div
+      id="consentBanner"
+      class="consent-banner"
+      role="dialog"
+      aria-live="polite"
+      aria-label="Consentimento de cookies"
+      hidden
+    >
+      <p>
+        Usamos cookies/armazenamento para anúncios. Você pode aceitar ou recusar
+        monetização.
+      </p>
+      <div class="consent-actions">
+        <button id="consentAccept" class="btn btn-primary" type="button">
+          Aceitar
+        </button>
+        <button id="consentReject" class="btn btn-ghost" type="button">
+          Recusar
+        </button>
+      </div>
+    </div>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Beautifier CodeFormatter Pro",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web",
+        "url": "https://beautifier.techcodecompany.com/index.html"
+      }
+    </script>
+
+    <script src="assets/js/formatter.js"></script>
+    <script src="assets/js/ui.js"></script>
+    <script src="assets/js/consent.js"></script>
+    <script src="assets/js/ads.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
